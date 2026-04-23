@@ -1,0 +1,168 @@
+body {
+
+margin: 0;
+font-family: Arial;
+
+}
+
+
+/* HEADER */
+
+.header {
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+padding: 15px;
+
+background: linear-gradient(to right, #4b2c20, #8b5e3c);
+
+color: white;
+
+}
+
+.menu a {
+
+color: white;
+text-decoration: none;
+margin-left: 15px;
+
+}
+
+
+/* HERO */
+
+.hero {
+
+display: flex;
+align-items: center;
+justify-content: space-around;
+
+padding: 40px;
+
+background: linear-gradient(to right, #d7ccc8, #efebe9);
+
+}
+
+.hero img {
+
+width: 300px;
+
+}
+
+.hero button {
+
+padding: 10px 20px;
+background-color: #4b2c20;
+color: white;
+border: none;
+
+}
+
+
+/* BENEFICIOS */
+
+.beneficios {
+
+display: flex;
+justify-content: space-around;
+
+padding: 40px;
+
+background: linear-gradient(to right, #ffe0b2, #ffcc80);
+
+}
+
+.card {
+
+width: 250px;
+
+padding: 15px;
+
+background-color: white;
+
+border-radius: 10px;
+
+}
+
+
+/* PRODUCTOS */
+
+.productos {
+
+display: flex;
+justify-content: space-around;
+
+padding: 40px;
+
+background: linear-gradient(to right, #dcedc8, #c5e1a5);
+
+}
+
+.producto {
+
+width: 250px;
+
+background-color: white;
+
+padding: 15px;
+
+border-radius: 10px;
+
+text-align: center;
+
+}
+
+.producto img {
+
+width: 100%;
+
+}
+
+
+/* CTA */
+
+.cta {
+
+display: flex;
+flex-direction: column;
+
+align-items: center;
+
+justify-content: center;
+
+padding: 40px;
+
+background: linear-gradient(to right, #ff8a65, #ff7043);
+
+color: white;
+
+}
+
+.cta button {
+
+padding: 10px 20px;
+
+background-color: white;
+
+color: #ff7043;
+
+border: none;
+
+}
+
+
+/* FOOTER */
+
+.footer {
+
+padding: 20px;
+
+text-align: center;
+
+background: linear-gradient(to right, #4b2c20, #8b5e3c);
+
+color: white;
+
+}
